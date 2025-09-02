@@ -1,0 +1,23 @@
+{
+  "name": "json-hosting",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "json-server --watch db.json --host 0.0.0.0 --port $PORT"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rashminumaretiya/json-hosting.git"
+  },
+  "dependencies": {
+    "json-server": "^0.17.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/rashminumaretiya/json-hosting/issues"
+  },
+  "homepage": "https://github.com/rashminumaretiya/json-hosting#readme",
+  "description": ""
+}
